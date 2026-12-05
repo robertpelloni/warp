@@ -76,3 +76,8 @@ warp-csharp/Server/appsettings*.json
 warp-csharp/Server/Properties/launchSettings.json
 rebuild/build/
 rebuild/staging/
+
+# Yarn cache (generated, 38MB)
+.yarn/cache/
+**/.yarn/**
+*.zip
